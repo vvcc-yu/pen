@@ -1,0 +1,14 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 16px;
+  height: 100vh;
+  padding: 16px;
+}
+
+.grid-item {
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid #ccc;
+}
